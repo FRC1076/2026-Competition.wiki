@@ -1,0 +1,1 @@
+Welcome to the 2026-Competition wiki!
