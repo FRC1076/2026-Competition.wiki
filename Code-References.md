@@ -1,6 +1,6 @@
 # General References
 Team 6328 (Mechanical Advantage) - 2026 Rebuilt
-Repository: [https://github.com/Mechanical-Advantage/RobotCode2026Public/tree/main)
+Repository: [https://github.com/Mechanical-Advantage/RobotCode2026Public/tree/main](https://github.com/Mechanical-Advantage/RobotCode2026Public/tree/main)
 
 # Turret Code
 
