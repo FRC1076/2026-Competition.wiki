@@ -24,3 +24,13 @@
 
 ### Team 254 (The Cheesy Poofs) - 2017 Steamworks
 - Repository: [https://github.com/Team254/FRC-2017-Public](https://github.com/Team254/FRC-2017-Public)
+
+# Shoot-On-The-Move Code
+### Orbit Software Session (June 2024)
+- Chief Delphi: [https://www.chiefdelphi.com/t/orbit-1690s-posetracking-and-shooting-on-the-move-software-session/467814](https://www.chiefdelphi.com/t/orbit-1690s-posetracking-and-shooting-on-the-move-software-session/467814)
+- YouTube Video: [https://www.youtube.com/watch?v=vUtVXz7ebEE](https://www.youtube.com/watch?v=vUtVXz7ebEE)
+
+### RustHOUNDS Rebuilt Ri3D
+- Chief Delphi: [https://www.chiefdelphi.com/t/rusthounds-ri3d-2026/507612](https://www.chiefdelphi.com/t/rusthounds-ri3d-2026/507612)
+- Robot Code Repository: [https://github.com/frc868/2026-Ri3D](https://github.com/frc868/2026-Ri3D)
+- Utility Library Repository: [https://github.com/frc868/houndutil](https://github.com/frc868/houndutil)
