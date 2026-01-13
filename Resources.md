@@ -33,4 +33,5 @@
 ### RustHOUNDS Rebuilt Ri3D
 - Chief Delphi: [https://www.chiefdelphi.com/t/rusthounds-ri3d-2026/507612](https://www.chiefdelphi.com/t/rusthounds-ri3d-2026/507612)
 - Robot Code Repository: [https://github.com/frc868/2026-Ri3D](https://github.com/frc868/2026-Ri3D)
+  - Shoot On The Move Code File: [https://github.com/frc868/2026-Ri3D/blob/main/src/main/java/frc/robot/subsystems/ShotCalculator.java](https://github.com/frc868/2026-Ri3D/blob/main/src/main/java/frc/robot/subsystems/ShotCalculator.java)
 - Utility Library Repository: [https://github.com/frc868/houndutil](https://github.com/frc868/houndutil)
