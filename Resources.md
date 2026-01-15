@@ -36,3 +36,8 @@
   - Shoot On The Move Code File: [https://github.com/frc868/2026-Ri3D/blob/main/src/main/java/frc/robot/subsystems/ShotCalculator.java](https://github.com/frc868/2026-Ri3D/blob/main/src/main/java/frc/robot/subsystems/ShotCalculator.java)
 - Utility Library Repository: [https://github.com/frc868/houndutil](https://github.com/frc868/houndutil)
   - Shoot On The Move Calculator: [https://github.com/frc868/houndutil/blob/main/src/main/java/com/techhounds/houndutil/houndlib/ShootOnTheFlyCalculator.java](https://github.com/frc868/houndutil/blob/main/src/main/java/com/techhounds/houndutil/houndlib/ShootOnTheFlyCalculator.java)
+
+# Object Detection
+### Team 8847
+- Mechanical Advantage mentioned they used their models
+- Downloads: [https://universe.roboflow.com/team-8847/](https://universe.roboflow.com/team-8847/)
