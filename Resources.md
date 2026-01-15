@@ -28,7 +28,8 @@
 # Shoot-On-The-Move Code
 ### Orbit Software Session (June 2024)
 - Chief Delphi: [https://www.chiefdelphi.com/t/orbit-1690s-posetracking-and-shooting-on-the-move-software-session/467814](https://www.chiefdelphi.com/t/orbit-1690s-posetracking-and-shooting-on-the-move-software-session/467814)
-- YouTube Video: [https://www.youtube.com/watch?v=vUtVXz7ebEE](https://www.youtube.com/watch?v=vUtVXz7ebEE)
+- YouTube Video 1 (Swerve & Control Systems: [https://www.youtube.com/watch?v=vUtVXz7ebEE](https://www.youtube.com/watch?v=vUtVXz7ebEE)
+- YouTube Video 2 (Pose Tracker and SOTM): [https://www.youtube.com/watch?v=N6ogT5DjGOk](https://www.youtube.com/watch?v=N6ogT5DjGOk)
 
 ### RustHOUNDS Rebuilt Ri3D
 - Chief Delphi: [https://www.chiefdelphi.com/t/rusthounds-ri3d-2026/507612](https://www.chiefdelphi.com/t/rusthounds-ri3d-2026/507612)
