@@ -38,6 +38,9 @@
 - Utility Library Repository: [https://github.com/frc868/houndutil](https://github.com/frc868/houndutil)
   - Shoot On The Move Calculator: [https://github.com/frc868/houndutil/blob/main/src/main/java/com/techhounds/houndutil/houndlib/ShootOnTheFlyCalculator.java](https://github.com/frc868/houndutil/blob/main/src/main/java/com/techhounds/houndutil/houndlib/ShootOnTheFlyCalculator.java)
 
+### 6328 Shot Calculator
+- GitHub Link: [https://github.com/Mechanical-Advantage/RobotCode2026Public/blob/main/src/main/java/org/littletonrobotics/frc2026/subsystems/shooter/ShotCalculator.java](https://github.com/Mechanical-Advantage/RobotCode2026Public/blob/main/src/main/java/org/littletonrobotics/frc2026/subsystems/shooter/ShotCalculator.java#)
+
 # Object Detection
 ### Team 8847
 - Mechanical Advantage mentioned they used their models
