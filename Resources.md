@@ -41,6 +41,9 @@
 ### 6328 Shot Calculator
 - GitHub Link: [https://github.com/Mechanical-Advantage/RobotCode2026Public/blob/main/src/main/java/org/littletonrobotics/frc2026/subsystems/shooter/ShotCalculator.java](https://github.com/Mechanical-Advantage/RobotCode2026Public/blob/main/src/main/java/org/littletonrobotics/frc2026/subsystems/shooter/ShotCalculator.java#)
 
+### Eeshwar (Redux Robotics person)
+- Blog post: [https://blog.eeshwark.com/robotblog/shooting-on-the-fly](https://blog.eeshwark.com/robotblog/shooting-on-the-fly)
+
 # Object Detection
 ### Team 8847
 - Mechanical Advantage mentioned they used their models
