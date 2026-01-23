@@ -43,6 +43,7 @@
 
 ### Eeshwar (Redux Robotics person)
 - Blog post: [https://blog.eeshwark.com/robotblog/shooting-on-the-fly](https://blog.eeshwark.com/robotblog/shooting-on-the-fly)
+- Blog post part 2: [https://blog.eeshwark.com/robotblog/shooting-on-the-fly-pt2](https://blog.eeshwark.com/robotblog/shooting-on-the-fly-pt2)
 
 # Object Detection
 ### Team 8847
