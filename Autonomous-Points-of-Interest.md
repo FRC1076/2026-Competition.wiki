@@ -14,5 +14,5 @@ All of the points on the left need to be interconnected (as in the robot can dir
 * Srt3 -> Int2 -> Cmb3
 
 ## Week One Stretch Goes
-* Srt1 -> Crs1 -> Int3
-* Srt3 -> Crs4 -> Int5
+* Srt1 -> Crs1 -> Int3 -> Cmb1
+* Srt3 -> Crs4 -> Int5 -> Cmb3
